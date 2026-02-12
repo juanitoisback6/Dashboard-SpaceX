@@ -1,0 +1,190 @@
+
+@font-face {
+  font-family: 'Brandon Grotesque';
+  src: url('path/to/BrandonGrotesque-Regular.woff2') format('woff2'),
+       url('path/to/BrandonGrotesque-Regular.woff') format('woff');
+ 
+}
+
+*{
+          margin: 0px;
+          font-family: 'Brandon Grotesque', Arial, Verdana, sans-serif;
+          color: white;
+}
+
+
+#sidebar{
+position: fixed;
+width: 200px;
+height: 100%;
+background-color: rgb(15, 15, 15);
+ 
+
+}
+
+#imgsidebar{
+          width: 180px;
+}
+
+main{
+          
+          margin-left: 200px;
+          background-color: rgb(0, 0, 0);
+}
+
+
+#sidebarsystems{
+
+          background-color: rgba(41, 41, 41, 0.377);
+          width: 180px;
+          height: 100px;
+          margin: 0 0px 0 10px;
+
+}
+
+#pharaSystems{
+          display: flex;
+          padding-top: 45px;
+          justify-content: center;
+}
+
+#sideBarTripulation{
+          padding: 10px 0 10px 0;
+          margin: 50px 0 0 10px;
+ background-color: rgba(41, 41, 41, 0.377);
+          width: 180px;
+          height: auto;
+          
+}
+
+#telemetrySide{
+display: flex;
+          padding-top: 45px;
+          justify-content: center;
+}
+
+ #sideBarTelemetry{
+     margin: 50px 0 0 10px;  
+ background-color: rgba(41, 41, 41, 0.377);
+          width: 180px;
+          height: 100px;
+ }
+
+
+ #panelTittle{
+        display: flex;
+        padding-top: 50px;
+        justify-content: center;  
+ }
+
+ #propulsion{
+
+          background-color: black;
+          height: 400px;
+           
+ }
+
+ #pTittle{
+         
+          padding: 30px 0 20px 0;
+          margin-top: 20px;
+         position: sticky;
+         top: 5px;
+         background-color: black;
+ }
+
+ #pContent{
+           
+         padding: 10px 0 30px 0;
+          margin-bottom: 20px;
+ }
+
+ #pGraph{
+          
+          display: flex;
+          align-items: center;
+          justify-content: center;
+ }
+
+ #pImg{
+          width: 300px;
+ }
+
+ #sTittle{
+           padding-top: 30px;
+          margin-top: 20px;
+         position: sticky;
+         top: 5px;
+ }
+
+ #systems{
+          background-color: black;
+          height: 400px;
+
+ }
+
+ #sTittle{
+          background-color: #000000;
+          padding: 10px 0 20px 0;
+ }
+
+ #sContent{
+           
+padding: 10px 0 30px 0;
+
+          
+ }
+
+ #sImg{
+          width: 400px;
+          
+ }
+ #sGraph{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+ }
+
+ #fuel{
+ 
+          height: 2000px;
+ }
+
+ #fTittle{
+           background-color: #000000;
+          padding: 10px 0 20px 0;
+         position: sticky;
+         top: 5px;
+ }
+ 
+ #fContent{
+         padding: 10px 0 30px 0;
+ }
+
+ #fGraph{
+          display: flex;
+          align-items: center;
+          justify-content: center;
+ }
+
+ #fImg{
+          width: 500px;
+ }
+
+ #abort{
+          position: fixed;
+          bottom: 10px;
+          right: 10px;
+          height: 70px;
+          width: 35;
+          background-color: rgb(87, 0, 0);
+          border-radius: 100px;
+          cursor: pointer;
+          font-weight: bold;
+           
+          box-shadow: 0px 3px 35px 3px #f8f8f8;
+ }
+
+ #abort:hover{
+          transform: scale(1.1);
+ }
